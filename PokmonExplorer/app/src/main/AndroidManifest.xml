@@ -1,0 +1,29 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.pokemonexplorer">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:name=".PokemonExplorerApp"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Pokémon Explorer"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true">
+
+        <activity
+            android:name=".ui.screen.VideoSplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.PokemonExplorer.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:theme="@style/Theme.PokemonExplorer.NoActionBar" />
+    </application>
+</manifest>
